@@ -1,16 +1,26 @@
-## Hi there 👋
+# Olá, eu sou o Matheus Rubim! 👋
 
-<!--
-**Rubimze/Rubimze** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista de sistemas focado em transição para o desenvolvimento **Back-end Java**. Atualmente, trabalho na Bagy (Locaweb) em Belo Horizonte e busco aplicar tecnologia para resolver problemas reais e escaláveis.
 
-Here are some ideas to get you started:
+### 🚀 Sobre Mim
+* 🎓 Graduado em **Análise e Desenvolvimento de Sistemas** (concluído em Julho de 2025).
+* 📚 Futuro pós-graduando em **Tecnologia Java** pela UTFPR (início em Março de 2026).
+* 🛠️ Experiência prática como **Analista N2** no ecossistema de e-commerce da Locaweb, atuando nos produtos Bagy e Tray.
+* 📍 Baseado em Belo Horizonte, MG.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Minha Stack Técnica
+* **Linguagens:** Java (Foco em OOP, Collections, Streams).
+* **Frameworks:** Spring Boot.
+* **Infra & Ferramentas:** AWS (S3), Docker, Git, Maven.
+* **Sistemas:** Usuário de macOS e IntelliJ IDEA.
+
+### 📂 Projetos em Destaque
+* **[qr-code-generator](https://github.com/Rubimze/qr-code-generator):** API Spring Boot integrada à AWS S3 para geração e persistência de QR Codes.
+* **[sudoku-java-swing](https://github.com/Rubimze/sudoku-java-swing):** Jogo completo de Sudoku com interface gráfica (GUI) e lógica de validação.
+
+### 📫 Como me encontrar
+* **LinkedIn:** [https://www.linkedin.com/in/matheusrubim/]
+* **E-mail:** [matheus.rubim0408@gmail.com]
+
+---
+*"Transformando café em código e bugs em aprendizado."*
