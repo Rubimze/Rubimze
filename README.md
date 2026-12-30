@@ -59,5 +59,3 @@ Organiza jogos em listas e permite mudar a ordem de cada uma.<br>
 ### `rubim.dev(contato);`
 
 Quer conversar sobre uma vaga ou um projeto? Escreva para [contatorubimze@gmail.com](mailto:contatorubimze@gmail.com) ou me chame no [LinkedIn](https://www.linkedin.com/in/matheusrubim/).
-
-*Transformando café em código e bugs em aprendizado.*
